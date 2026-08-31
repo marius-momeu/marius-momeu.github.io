@@ -36,14 +36,20 @@ was also affiliated with Brown University, where I worked closely with
 [Vasileios P. Kemerlis's](https://cs.brown.edu/people/vpk/) group.
 
 My research goal is to make systems software reliable and secure by preventing
-and detecting flaws that programmers may introduce during development. I am currently
-building automated AI pipelines that leverage multi-agent orchestration to
-tackle hard problems in software engineering at scale:
+and detecting flaws before attackers can exploit them. My current focus is on developing
+**[Crustify](https://github.com/crustify-rs/crustify-cli)**, an agent harness that leverages LLMs
+to tackle Rust tasks correctly, efficiently, and at scale. Crustify can:
 
-- [Crustify](https://dev.to/mariusmomeu/i-spent-174-transpiling-12-open-source-c-projects-28k-lines-to-rust-heres-what-happened-3g9i): Porting large C codebases to Rust ([DARPA's TRACTOR program](https://www.darpa.mil/research/programs/translating-all-c-to-rust))
-- [Ryno](https://github.com/rynoai/ryno): Finding and fixing security vulnerabilities in arbitrary software
-- AI semantic reasoning to enhance testing and fuzzing coverage
-- [KISS Sorcar](https://github.com/ksenxx/kiss_ai): AI agent framework and dev assistant
+- Migrate production C/C++ codebases to Rust
+- Generate safe Rust bindings over unsafe APIs
+- Find UB and memory-safety vulnerabilities in Rust code
+
+This work is part of [DARPA's TRACTOR program](https://www.darpa.mil/research/programs/translating-all-c-to-rust), which aims to automate the translation of legacy C codebases into idiomatic, memory-safe Rust.
+
+I am also involved in the following projects for automating software engineering and security tasks using LLMs:
+
+- [Revelio](https://github.com/m1-llie/Revelio) — Agent harness for finding and reproducing security-critical memory-safety vulnerabilities in C code
+- [KISS Sorcar](https://github.com/ksenxx/kiss_ai) — General purpose agent framework for long horizon tasks and AI discovery
 
 Previously, I worked on hardware-assisted software hardening and vulnerability fuzzing, developing the following tools:
 

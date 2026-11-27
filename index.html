@@ -1,41 +1,325 @@
-<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Marius Momeu </title> <meta name="author" content="Marius Momeu"> <meta name="description" content="A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design. "> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <link rel="stylesheet" href="/assets/css/bootstrap.min.css?v=a4b3f509e79c54a512b890d73235ef04"> <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="/assets/css/academicons.min.css?v=f0b7046b84e425c55f3463ac249818f5"> <link defer rel="stylesheet" href="/assets/css/scholar-icons.css?v=62b2ac103a88034e6882a5be5f3e2772"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=d41d8cd98f00b204e9800998ecf8427e"> <link rel="canonical" href="https://marius.momeu.io/"> <script src="/assets/js/theme.js?v=5fea5159b787642c1bbc1f334d60f883"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
-    initTheme();
-  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse text-right" id="navbarNav"> <ul class="navbar-nav ml-auto flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/">About <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item"> <button id="search-toggle" title="Search" onclick="openSearchModal()"> <span class="nav-link"><i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" title="Change theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title"> <span class="font-weight-bold">Marius</span> <span class="font-weight-bold">Momeu</span> </h1> <p class="desc">Postdoc Researcher @ UC Berkeley · AI for Software Engineering and Security</p> </header> <article> <div class="profile float-right"> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/rac-charter-new-480.webp 480w,/assets/img/rac-charter-new-800.webp 800w,/assets/img/rac-charter-new-1400.webp 1400w," type="image/webp" sizes="(min-width: 930px) 270.0px, (min-width: 576px) 30vw, 95vw"> <img src="/assets/img/rac-charter-new.png?v=296e224d12cc0ac2dd6ad645c28079d2" class="img-fluid z-depth-1 rounded" width="100%" height="auto" alt="rac-charter-new.png" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"> </source></picture> </figure> <div class="more-info"> <p>Berkeley, California</p> </div> </div> <div class="clearfix"> <p>I am a postdoc researcher in the <a href="https://sky.cs.berkeley.edu/people/" rel="external nofollow noopener" target="_blank">Sky Computing Lab</a> at UC Berkeley, in <a href="https://people.eecs.berkeley.edu/~ksen/?rnd=1778808524440" rel="external nofollow noopener" target="_blank">Koushik Sen’s</a> group. I completed my PhD <em>summa cum laude</em> at TU Munich in the <a href="https://www.sec.in.tum.de/i20/people" rel="external nofollow noopener" target="_blank">Chair of IT Security</a> under the supervision of <a href="https://en.wikipedia.org/wiki/Claudia_Eckert_(computer_scientist)" rel="external nofollow noopener" target="_blank">Claudia Eckert</a>. I was also affiliated with Brown University, where I worked closely with <a href="https://cs.brown.edu/people/vpk/" rel="external nofollow noopener" target="_blank">Vasileios P. Kemerlis’s</a> group.</p> <p>My research goal is to make systems software reliable and secure by preventing and detecting flaws before attackers can exploit them. My current focus is on developing <strong><a href="https://github.com/crustify-rs/crustify-cli" rel="external nofollow noopener" target="_blank">Crustify</a></strong>, an agent harness that leverages LLMs to tackle Rust tasks correctly, efficiently, and at scale. Crustify can:</p> <ul> <li>Migrate production C/C++ codebases to Rust</li> <li>Generate safe Rust bindings over unsafe APIs</li> <li>Find UB and memory-safety vulnerabilities in Rust code</li> </ul> <p>This work is part of <a href="https://www.darpa.mil/research/programs/translating-all-c-to-rust" rel="external nofollow noopener" target="_blank">DARPA’s TRACTOR program</a>, which aims to automate the translation of legacy C codebases into idiomatic, memory-safe Rust.</p> <p>I am also involved in the following projects for automating software engineering and security tasks using LLMs:</p> <ul> <li> <a href="https://github.com/m1-llie/Revelio" rel="external nofollow noopener" target="_blank">Revelio</a> — Agent harness for finding and reproducing security-critical memory-safety vulnerabilities in C code</li> <li> <a href="https://github.com/ksenxx/kiss_ai" rel="external nofollow noopener" target="_blank">KISS Sorcar</a> — General purpose agent framework for long horizon tasks and AI discovery</li> </ul> <p>Previously, I worked on hardware-assisted software hardening and vulnerability fuzzing, developing the following tools:</p> <ul> <li> <a href="https://www.ndss-symposium.org/ndss-paper/hypermirage-direct-state-manipulation-in-hybrid-virtual-cpu-fuzzing/" rel="external nofollow noopener" target="_blank">HyperMirage</a> — direct state manipulation for hybrid virtual-CPU fuzzing of hypervisors</li> <li> <a href="https://ieeexplore.ieee.org/abstract/document/11023322" rel="external nofollow noopener" target="_blank">IUBIK</a> — isolating user bytes in commodity OS kernels via ARM MTE</li> <li> <a href="https://dl.acm.org/doi/abs/10.1145/3658644.3670279" rel="external nofollow noopener" target="_blank">SafeSlab</a> — mitigating use-after-free vulnerabilities with Intel MPK</li> <li> <a href="https://dl.acm.org/doi/abs/10.1145/3634737.3644994" rel="external nofollow noopener" target="_blank">ISLAB</a> — protecting security-critical memory management metadata via Intel SMAP</li> <li> <a href="https://ieeexplore.ieee.org/abstract/document/9152671" rel="external nofollow noopener" target="_blank">xMP</a> — selective memory protection for kernel and user space via Intel EPT</li> </ul> </div> <h2> <a href="/news/" style="color: inherit">News</a> </h2> <div class="news"> <div class="table-responsive" style="max-height: 60vw"> <table class="table table-sm table-borderless"> <tr> <th scope="row" style="width: 20%">Apr 01, 2026</th> <td> Started as a postdoctoral researcher in the <a href="https://sky.cs.berkeley.edu/people/" rel="external nofollow noopener" target="_blank">Sky Computing Lab</a> at UC Berkeley. <img class="emoji" title=":wave:" alt=":wave:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f44b.png" height="20" width="20"> </td> </tr> <tr> <th scope="row" style="width: 20%">Mar 27, 2026</th> <td> Successfully defended my PhD <a href="https://mediatum.ub.tum.de/doc/1834845/1834845.pdf" rel="external nofollow noopener" target="_blank">thesis</a> <em>summa cum laude</em> at TU Munich. <img class="emoji" title=":mortar_board:" alt=":mortar_board:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f393.png" height="20" width="20"> </td> </tr> <tr> <th scope="row" style="width: 20%">Feb 23, 2026</th> <td> <strong>HyperMirage</strong> appeared at <a href="https://www.ndss-symposium.org/ndss-paper/hypermirage-direct-state-manipulation-in-hybrid-virtual-cpu-fuzzing/" rel="external nofollow noopener" target="_blank">NDSS 2026</a>. </td> </tr> <tr> <th scope="row" style="width: 20%">Nov 14, 2025</th> <td> Presented <strong>IUBIK</strong> at the <a href="https://www.linkedin.com/posts/arc-csaw2025-csawabreurope-share-7390021185712996353-7tDC" rel="external nofollow noopener" target="_blank">CSAW’25 Applied Research Competition</a> final in Valence, France. </td> </tr> <tr> <th scope="row" style="width: 20%">May 12, 2025</th> <td> Presented <strong>IUBIK</strong> at <a href="https://ieeexplore.ieee.org/abstract/document/11023322" rel="external nofollow noopener" target="_blank">IEEE S&amp;P 2025</a>. </td> </tr> </table> </div> </div> <h2> <a href="/publications/" style="color: inherit">Selected Publications</a> </h2> <div class="publications"> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">S&amp;P</abbr> </div> <div id="proskurin2020xmp" class="col-sm-8"> <div class="title">xMP: Selective Memory Protection for Kernel and User Space</div> <div class="author"> Sergej Proskurin, <em>Marius Momeu</em>, Seyedhamed Ghavamnia, Vasileios P. Kemerlis, and Michalis Polychronakis </div> <div class="periodical"> <em>In IEEE Symposium on Security and Privacy (S&amp;P)</em>, May 2020 </div> <div class="periodical"> </div> <div class="links"> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://ieeexplore.ieee.org/abstract/document/9152671" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a> <a href="https://github.com/virtsec/xmp" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">proskurin2020xmp</span><span class="p">,</span>
-  <span class="na">title</span> <span class="p">=</span> <span class="s">{xMP: Selective Memory Protection for Kernel and User Space}</span><span class="p">,</span>
-  <span class="na">author</span> <span class="p">=</span> <span class="s">{Proskurin, Sergej and Momeu, Marius and Ghavamnia, Seyedhamed and Kemerlis, Vasileios P. and Polychronakis, Michalis}</span><span class="p">,</span>
-  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{IEEE Symposium on Security and Privacy (S&amp;P)}</span><span class="p">,</span>
-  <span class="na">pages</span> <span class="p">=</span> <span class="s">{563--577}</span><span class="p">,</span>
-  <span class="na">year</span> <span class="p">=</span> <span class="s">{2020}</span><span class="p">,</span>
-  <span class="na">month</span> <span class="p">=</span> <span class="nv">may</span><span class="p">,</span>
-  <span class="na">organization</span> <span class="p">=</span> <span class="s">{IEEE}</span><span class="p">,</span>
-<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">CCS</abbr> </div> <div id="momeu2024safeslab" class="col-sm-8"> <div class="title">Safeslab: Mitigating Use-After-Free Vulnerabilities via Memory Protection Keys</div> <div class="author"> <em>Marius Momeu</em>, Simon Schnückel, Kai Angnis, Michalis Polychronakis, and Vasileios P. Kemerlis </div> <div class="periodical"> <em>In ACM SIGSAC Conference on Computer and Communications Security (CCS)</em>, Oct 2024 </div> <div class="periodical"> </div> <div class="links"> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://dl.acm.org/doi/abs/10.1145/3658644.3670279" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a> <a href="https://github.com/marius-momeu/safeslab" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">momeu2024safeslab</span><span class="p">,</span>
-  <span class="na">title</span> <span class="p">=</span> <span class="s">{Safeslab: Mitigating Use-After-Free Vulnerabilities via Memory Protection Keys}</span><span class="p">,</span>
-  <span class="na">author</span> <span class="p">=</span> <span class="s">{Momeu, Marius and Schn{\"u}ckel, Simon and Angnis, Kai and Polychronakis, Michalis and Kemerlis, Vasileios P.}</span><span class="p">,</span>
-  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{ACM SIGSAC Conference on Computer and Communications Security (CCS)}</span><span class="p">,</span>
-  <span class="na">pages</span> <span class="p">=</span> <span class="s">{1345--1359}</span><span class="p">,</span>
-  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
-  <span class="na">month</span> <span class="p">=</span> <span class="nv">oct</span><span class="p">,</span>
-<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">ASIACCS</abbr> </div> <div id="momeu2024islab" class="col-sm-8"> <div class="title">ISLAB: Immutable Memory Management Metadata for Commodity Operating System Kernels</div> <div class="author"> <em>Marius Momeu</em>, Fabian Kilger, Christopher Roemheld, Simon Schnückel, Sergej Proskurin, Michalis Polychronakis, and Vasileios P. Kemerlis </div> <div class="periodical"> <em>In ACM Asia Conference on Computer and Communications Security (ASIACCS)</em>, Jul 2024 </div> <div class="periodical"> </div> <div class="links"> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://dl.acm.org/doi/abs/10.1145/3634737.3644994" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a> <a href="https://github.com/marius-momeu/islab" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">momeu2024islab</span><span class="p">,</span>
-  <span class="na">title</span> <span class="p">=</span> <span class="s">{ISLAB: Immutable Memory Management Metadata for Commodity Operating System Kernels}</span><span class="p">,</span>
-  <span class="na">author</span> <span class="p">=</span> <span class="s">{Momeu, Marius and Kilger, Fabian and Roemheld, Christopher and Schn{\"u}ckel, Simon and Proskurin, Sergej and Polychronakis, Michalis and Kemerlis, Vasileios P.}</span><span class="p">,</span>
-  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{ACM Asia Conference on Computer and Communications Security (ASIACCS)}</span><span class="p">,</span>
-  <span class="na">pages</span> <span class="p">=</span> <span class="s">{1159--1172}</span><span class="p">,</span>
-  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
-  <span class="na">month</span> <span class="p">=</span> <span class="nv">jul</span><span class="p">,</span>
-<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">S&amp;P</abbr> </div> <div id="momeu2025iubik" class="col-sm-8"> <div class="title">IUBIK: Isolating User Bytes in Commodity Operating System Kernels via Memory Tagging Extensions</div> <div class="author"> <em>Marius Momeu</em>, Alexander J. Gaidis, Jasper Heidt, and Vasileios P. Kemerlis </div> <div class="periodical"> <em>In IEEE Symposium on Security and Privacy (S&amp;P)</em>, May 2025 </div> <div class="periodical"> </div> <div class="links"> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://ieeexplore.ieee.org/abstract/document/11023322" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a> <a href="https://github.com/marius-momeu/iubik" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">momeu2025iubik</span><span class="p">,</span>
-  <span class="na">title</span> <span class="p">=</span> <span class="s">{IUBIK: Isolating User Bytes in Commodity Operating System Kernels via Memory Tagging Extensions}</span><span class="p">,</span>
-  <span class="na">author</span> <span class="p">=</span> <span class="s">{Momeu, Marius and Gaidis, Alexander J. and vd Heidt, Jasper and Kemerlis, Vasileios P.}</span><span class="p">,</span>
-  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{IEEE Symposium on Security and Privacy (S&amp;P)}</span><span class="p">,</span>
-  <span class="na">pages</span> <span class="p">=</span> <span class="s">{867--885}</span><span class="p">,</span>
-  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
-  <span class="na">month</span> <span class="p">=</span> <span class="nv">may</span><span class="p">,</span>
-  <span class="na">organization</span> <span class="p">=</span> <span class="s">{IEEE}</span><span class="p">,</span>
-<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">NDSS</abbr> </div> <div id="andreas2026hypermirage" class="col-sm-8"> <div class="title">HyperMirage: Direct State Manipulation in Hybrid Virtual CPU Fuzzing</div> <div class="author"> Manuel Andreas, Fabian Specht, and <em>Marius Momeu</em> </div> <div class="periodical"> <em>In Network and Distributed System Security Symposium (NDSS)</em>, Feb 2026 </div> <div class="periodical"> </div> <div class="links"> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://www.ndss-symposium.org/ndss-paper/hypermirage-direct-state-manipulation-in-hybrid-virtual-cpu-fuzzing/" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">HTML</a> <a href="https://github.com/tum-itsec/hypermirage" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">andreas2026hypermirage</span><span class="p">,</span>
-  <span class="na">title</span> <span class="p">=</span> <span class="s">{HyperMirage: Direct State Manipulation in Hybrid Virtual CPU Fuzzing}</span><span class="p">,</span>
-  <span class="na">author</span> <span class="p">=</span> <span class="s">{Andreas, Manuel and Specht, Fabian and Momeu, Marius}</span><span class="p">,</span>
-  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{Network and Distributed System Security Symposium (NDSS)}</span><span class="p">,</span>
-  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
-  <span class="na">month</span> <span class="p">=</span> <span class="nv">feb</span><span class="p">,</span>
-<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> </ol> </div> <div class="social"> <div class="contact-icons"> <a href="mailto:marius.momeu@berkeley.edu" title="Email"><i class="fa-solid fa-envelope"></i></a> <a href="https://scholar.google.com/citations?user=HY5JCGUAAAAJ" title="Scholar userid" rel="external nofollow noopener" target="_blank"><i class="ai ai-google-scholar"></i></a> <a href="https://www.linkedin.com/in/mariusmomeu" title="Linkedin username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a> <a href="https://twitter.com/MariusMomeu" title="X username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-x-twitter"></i></a> </div> <div class="contact-note">You can best reach me via email. </div> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Marius Momeu. </div> </footer> <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script> <script src="/assets/js/bootstrap.bundle.min.js"></script> <script src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=a0db7e5d5c70cc3252b3138b0c91dcaf" type="text/javascript"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/js/zoom.js?v=85ddb88934d28b74e78031fd54cf8308"></script> <script src="/assets/js/no_defer.js?v=2781658a0a2b13ed609542042a859126"></script> <script defer src="/assets/js/common.js?v=c15de51d4bb57887caa2c21988d97279"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=d9f17b6adc2311cbabd747f4538bb15f"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/js/mathjax-setup.js?v=a5bb4e6a542c546dd929b24b8b236dfd"></script> <script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6" crossorigin="anonymous"></script> <script defer src="/assets/js/progress-bar.js?v=2f30e0e6801ea8f5036fa66e1ab0a71a" type="text/javascript"></script> <script src="/assets/js/vanilla-back-to-top.min.js?v=f40d453793ff4f64e238e420181a1d17"></script> <script>
-    addBackToTop();
-  </script> <script type="module" src="/assets/js/search/ninja-keys.min.js?v=a3446f084dcaecc5f75aa1757d087dcf"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/js/search-setup.js?v=6c304f7b1992d4b60f7a07956e52f04a"></script> <script src="/assets/js/search-data.js"></script> <script src="/assets/js/shortcut-key.js?v=ccc841c459bfc0e64c1c2b5acd10df02"></script> </body> </html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"><title>Marius Momeu</title>
+    <meta name="description" content="Marius Momeu is a software security researcher at UC Berkeley who builds AI agents that write more secure and correct software, and that find and fix memory-safety bugs at scale.">
+    <link rel="canonical" href="https://marius.momeu.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Marius Momeu">
+    <meta property="og:description" content="Marius Momeu is a software security researcher at UC Berkeley who builds AI agents that write more secure and correct software, and that find and fix memory-safety bugs at scale.">
+    <meta property="og:url" content="https://marius.momeu.io/">
+    <meta property="og:image" content="https://marius.momeu.io/assets/img/marius-640.webp">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/css/main.css">
+  </head>
+  <body class="home">
+    <header class="site-header">
+      <a class="site-name" href="/">Marius Momeu</a>
+      <nav aria-label="Main">
+        <a href="/publications/">Publications</a>
+        <a href="/assets/pdf/cv-marius.pdf">CV</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro">
+  <picture class="portrait">
+    <source type="image/webp" srcset="/assets/img/marius-320.webp 1x, /assets/img/marius-640.webp 2x" />
+    <img src="/assets/img/marius-320.jpg" width="160" height="160" alt="Portrait of Marius Momeu" />
+  </picture>
+  <div>
+    <h1>Marius Momeu</h1>
+    <p class="tagline">AI for software security · Postdoc at UC Berkeley</p>
+    <p class="intro-actions">
+      <a class="button" href="/assets/pdf/cv-marius.pdf">CV (PDF)</a>
+      <a class="button button-quiet" href="mailto:marius.momeu@berkeley.edu">marius.momeu@berkeley.edu</a>
+    </p>
+  </div>
+</section>
+
+<div class="prose">
+
+  <p>I’m a software security researcher and postdoc in the
+<a href="https://sky.cs.berkeley.edu/people/">Sky Computing Lab</a> at UC Berkeley, working
+with <a href="https://people.eecs.berkeley.edu/~ksen/">Koushik Sen</a>. I build AI agents that
+write more secure and correct software, and that find and fix memory-safety bugs
+in the code we already depend on.</p>
+
+  <p>My main project is <strong><a href="https://github.com/crustify-rs/crustify">Crustify</a></strong>, an
+open-source agent harness for Rust. Its agents’ output is accepted only once tests,
+sanitizers or Miri confirm it. Crustify:</p>
+
+  <ul>
+    <li>migrates C/C++ codebases to Rust,</li>
+    <li>generates safe Rust bindings for C libraries (<a href="https://arxiv.org/abs/2611.10394">paper</a>),</li>
+    <li>audits Rust code for undefined behavior: 225 bugs in 16 crates, plus 11 in the
+Linux kernel’s Rust abstractions (<a href="https://arxiv.org/abs/2611.31813">paper</a>).</li>
+  </ul>
+
+  <p>I also worked on <a href="https://github.com/m1-llie/Revelio">Revelio</a>, which finds and
+reproduces memory-safety bugs in C, and <a href="https://github.com/ksenxx/kiss_ai">KISS Sorcar</a>,
+an agent framework for long-horizon tasks.</p>
+
+  <p>Before Berkeley, I did my Ph.D. (<em>summa cum laude</em>) at
+<a href="https://www.sec.in.tum.de/i20/people">TU Munich</a> with
+<a href="https://en.wikipedia.org/wiki/Claudia_Eckert_(computer_scientist)">Claudia Eckert</a>,
+and worked closely with <a href="https://cs.brown.edu/people/vpk/">Vasileios Kemerlis</a>’s
+group at Brown. I hardened OS kernels with commodity hardware features
+(<a href="/publications/#proskurin2020xmp">xMP</a>, <a href="/publications/#momeu2024islab">ISLAB</a>,
+<a href="/publications/#momeu2024safeslab">Safeslab</a>, <a href="/publications/#momeu2025iubik">IUBIK</a>)
+and fuzzed hypervisors (<a href="/publications/#andreas2026hypermirage">HyperMirage</a>).</p>
+
+</div>
+
+<section>
+  <h2 class="section-label">News</h2>
+  <ul class="news">
+    <li>
+      <time datetime="2026-11-24T17:00:00+00:00">Nov 2026</time>
+      <div>New preprint: <a href="https://arxiv.org/abs/2611.31813">agentic discovery of soundness bugs in safe Rust bindings</a>. Crustify found 225 undefined-behavior bugs in 16 crates and 11 in the Linux kernel’s Rust abstractions.
+</div>
+    </li>
+    <li>
+      <time datetime="2026-11-07T17:00:00+00:00">Nov 2026</time>
+      <div>New preprint: <a href="https://arxiv.org/abs/2611.10394">Crustify generates safe Rust bindings for repository-scale C libraries</a>, covering about 42% of the public APIs of libgit2 and FFmpeg.
+</div>
+    </li>
+    <li>
+      <time datetime="2026-07-01T16:00:00+00:00">Jul 2026</time>
+      <div>Open-sourced <a href="https://github.com/crustify-rs/crustify">Crustify</a>, our agent harness for migrating C/C++ to Rust, generating safe Rust bindings, and finding undefined behavior in Rust code.
+</div>
+    </li>
+    <li>
+      <time datetime="2026-04-01T17:00:00+00:00">Apr 2026</time>
+      <div>Started as a postdoctoral researcher in the <a href="https://sky.cs.berkeley.edu/people/">Sky Computing Lab</a> at UC Berkeley.
+</div>
+    </li>
+    <li>
+      <time datetime="2026-03-27T16:00:00+00:00">Mar 2026</time>
+      <div>Defended my Ph.D. <a href="https://mediatum.ub.tum.de/doc/1834845/1834845.pdf">thesis</a> at TU Munich, <em>summa cum laude</em>.
+</div>
+    </li>
+    <li>
+      <time datetime="2026-02-23T17:00:00+00:00">Feb 2026</time>
+      <div><strong>HyperMirage</strong> appeared at <a href="https://www.ndss-symposium.org/ndss-paper/hypermirage-direct-state-manipulation-in-hybrid-virtual-cpu-fuzzing/">NDSS 2026</a>.
+</div>
+    </li>
+  </ul>
+  <details class="more-news">
+    <summary>Earlier news</summary>
+    <ul class="news">
+      <li>
+        <time datetime="2025-11-14T08:00:00+00:00">Nov 2025</time>
+        <div>Presented <strong>IUBIK</strong> at the <a href="https://www.linkedin.com/posts/arc-csaw2025-csawabreurope-share-7390021185712996353-7tDC">CSAW’25 Applied Research Competition</a> final in Valence, France.
+</div>
+      </li>
+      <li>
+        <time datetime="2025-05-12T16:00:00+00:00">May 2025</time>
+        <div>Presented <strong>IUBIK</strong> at <a href="https://ieeexplore.ieee.org/abstract/document/11023322">IEEE S&amp;P 2025</a>.
+</div>
+      </li>
+    </ul>
+  </details>
+</section>
+
+<section>
+  <h2 class="section-label">Selected publications</h2>
+  <div class="selected">
+  <h2 class="bibliography">1</h2>
+<ol class="bibliography"><li><article class="pub" id="momeu2026crustify">
+  <div class="pub-tag">arXiv</div>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.10394">Crustify: Repository-Level Generation of Safe Rust Bindings with LLM Agents and Coverage-Guided Testing</a></h3>
+    <p class="pub-authors"><strong>Marius Momeu</strong>, Marius Arvinte, Cory Cornelius, and Koushik Sen</p>
+    <p class="pub-venue">Preprint · Nov 2026</p>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2611.10394">arXiv</a><a href="https://github.com/crustify-rs/crustify">Code</a><details><summary>BibTeX</summary><pre>@article{momeu2026crustify,
+  title = {Crustify: Repository-Level Generation of Safe Rust Bindings with LLM Agents and Coverage-Guided Testing},
+  author = {Momeu, Marius and Arvinte, Marius and Cornelius, Cory and Sen, Koushik},
+  journal = {arXiv preprint arXiv:2611.10394},
+  year = {2026},
+  month = nov,
+}
+</pre></details>
+    </div>
+  </div>
+</article>
+</li></ol>
+<h2 class="bibliography">2</h2>
+<ol class="bibliography"><li><article class="pub" id="momeu2026soundness">
+  <div class="pub-tag">arXiv</div>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://arxiv.org/abs/2611.31813">Agentic Discovery of Soundness Bugs in Safe Rust Bindings</a></h3>
+    <p class="pub-authors"><strong>Marius Momeu</strong> and Koushik Sen</p>
+    <p class="pub-venue">Preprint · Nov 2026</p>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2611.31813">arXiv</a><a href="https://github.com/crustify-rs/crustify">Code</a><details><summary>BibTeX</summary><pre>@article{momeu2026soundness,
+  title = {Agentic Discovery of Soundness Bugs in Safe Rust Bindings},
+  author = {Momeu, Marius and Sen, Koushik},
+  journal = {arXiv preprint arXiv:2611.31813},
+  year = {2026},
+  month = nov,
+}
+</pre></details>
+    </div>
+  </div>
+</article>
+</li></ol>
+<h2 class="bibliography">3</h2>
+<ol class="bibliography"><li><article class="pub" id="hou2026revelio">
+  <div class="pub-tag">arXiv</div>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://arxiv.org/abs/2606.22263">Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection For Repository-Scale Codebases</a></h3>
+    <p class="pub-authors">Yiwei Hou, Hao Wang, Muxi Lyu, <strong>Marius Momeu</strong>, Eric Nguyen, Taige Yang, Koushik Sen, Dawn Song, and David Wagner</p>
+    <p class="pub-venue">Preprint · Jun 2026</p>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2606.22263">arXiv</a><a href="https://github.com/m1-llie/Revelio">Code</a><details><summary>BibTeX</summary><pre>@article{hou2026revelio,
+  title = {Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection For Repository-Scale Codebases},
+  author = {Hou, Yiwei and Wang, Hao and Lyu, Muxi and Momeu, Marius and Nguyen, Eric and Yang, Taige and Sen, Koushik and Song, Dawn and Wagner, David},
+  journal = {arXiv preprint arXiv:2606.22263},
+  year = {2026},
+  month = jun,
+}
+</pre></details>
+    </div>
+  </div>
+</article>
+</li></ol>
+<h2 class="bibliography">4</h2>
+<ol class="bibliography"><li><article class="pub" id="cornelius2026ideas">
+  <div class="pub-tag">S&amp;P Mag.</div>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11635938">IDEAS: C-to-Rust Translation Using Improved Large Language Model Decoding and Automated Equivalence Testing</a></h3>
+    <p class="pub-authors">Cory Cornelius, Marcela S. Melara, Wei Xu, Marius Arvinte, <strong>Marius Momeu</strong>, Jingxuan He, Koushik Sen, and Dawn Song</p>
+    <p class="pub-venue">IEEE Security &amp; Privacy · 2026</p>
+    <div class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/11635938">Paper</a><details><summary>BibTeX</summary><pre>@article{cornelius2026ideas,
+  title = {IDEAS: C-to-Rust Translation Using Improved Large Language Model Decoding and Automated Equivalence Testing},
+  author = {Cornelius, Cory and Melara, Marcela S. and Xu, Wei and Arvinte, Marius and Momeu, Marius and He, Jingxuan and Sen, Koushik and Song, Dawn},
+  journal = {IEEE Security \&amp; Privacy},
+  pages = {2--11},
+  year = {2026},
+}
+</pre></details>
+    </div>
+  </div>
+</article>
+</li></ol>
+<h2 class="bibliography">5</h2>
+<ol class="bibliography"><li><article class="pub" id="andreas2026hypermirage">
+  <div class="pub-tag">NDSS</div>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://www.ndss-symposium.org/ndss-paper/hypermirage-direct-state-manipulation-in-hybrid-virtual-cpu-fuzzing/">HyperMirage: Direct State Manipulation in Hybrid Virtual CPU Fuzzing</a></h3>
+    <p class="pub-authors">Manuel Andreas, Fabian Specht, and <strong>Marius Momeu</strong></p>
+    <p class="pub-venue">Network and Distributed System Security Symposium (NDSS) · Feb 2026</p>
+    <div class="pub-links"><a href="https://www.ndss-symposium.org/ndss-paper/hypermirage-direct-state-manipulation-in-hybrid-virtual-cpu-fuzzing/">Paper</a><a href="https://github.com/tum-itsec/hypermirage">Code</a><details><summary>BibTeX</summary><pre>@inproceedings{andreas2026hypermirage,
+  title = {HyperMirage: Direct State Manipulation in Hybrid Virtual CPU Fuzzing},
+  author = {Andreas, Manuel and Specht, Fabian and Momeu, Marius},
+  booktitle = {Network and Distributed System Security Symposium (NDSS)},
+  year = {2026},
+  month = feb,
+}
+</pre></details>
+    </div>
+  </div>
+</article>
+</li></ol>
+<h2 class="bibliography">6</h2>
+<ol class="bibliography"><li><article class="pub" id="momeu2025iubik">
+  <div class="pub-tag">S&amp;P</div>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/11023322">IUBIK: Isolating User Bytes in Commodity Operating System Kernels via Memory Tagging Extensions</a></h3>
+    <p class="pub-authors"><strong>Marius Momeu</strong>, Alexander J. Gaidis, Jasper vd Heidt, and Vasileios P. Kemerlis</p>
+    <p class="pub-venue">IEEE Symposium on Security and Privacy (S&amp;P) · May 2025</p>
+    <div class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/11023322">Paper</a><a href="https://github.com/marius-momeu/iubik">Code</a><details><summary>BibTeX</summary><pre>@inproceedings{momeu2025iubik,
+  title = {IUBIK: Isolating User Bytes in Commodity Operating System Kernels via Memory Tagging Extensions},
+  author = {Momeu, Marius and Gaidis, Alexander J. and {vd Heidt}, Jasper and Kemerlis, Vasileios P.},
+  booktitle = {IEEE Symposium on Security and Privacy (S&amp;P)},
+  pages = {867--885},
+  year = {2025},
+  month = may,
+  organization = {IEEE},
+}
+</pre></details>
+    </div>
+  </div>
+</article>
+</li></ol>
+<h2 class="bibliography">7</h2>
+<ol class="bibliography"><li><article class="pub" id="momeu2024safeslab">
+  <div class="pub-tag">CCS</div>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://dl.acm.org/doi/abs/10.1145/3658644.3670279">Safeslab: Mitigating Use-After-Free Vulnerabilities via Memory Protection Keys</a></h3>
+    <p class="pub-authors"><strong>Marius Momeu</strong>, Simon Schnückel, Kai Angnis, Michalis Polychronakis, and Vasileios P. Kemerlis</p>
+    <p class="pub-venue">ACM SIGSAC Conference on Computer and Communications Security (CCS) · Oct 2024</p>
+    <div class="pub-links"><a href="https://dl.acm.org/doi/abs/10.1145/3658644.3670279">Paper</a><a href="https://github.com/marius-momeu/safeslab">Code</a><details><summary>BibTeX</summary><pre>@inproceedings{momeu2024safeslab,
+  title = {Safeslab: Mitigating Use-After-Free Vulnerabilities via Memory Protection Keys},
+  author = {Momeu, Marius and Schn{\&quot;u}ckel, Simon and Angnis, Kai and Polychronakis, Michalis and Kemerlis, Vasileios P.},
+  booktitle = {ACM SIGSAC Conference on Computer and Communications Security (CCS)},
+  pages = {1345--1359},
+  year = {2024},
+  month = oct,
+}
+</pre></details>
+    </div>
+  </div>
+</article>
+</li></ol>
+<h2 class="bibliography">8</h2>
+<ol class="bibliography"><li><article class="pub" id="momeu2024islab">
+  <div class="pub-tag">ASIACCS</div>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://dl.acm.org/doi/abs/10.1145/3634737.3644994">ISLAB: Immutable Memory Management Metadata for Commodity Operating System Kernels</a></h3>
+    <p class="pub-authors"><strong>Marius Momeu</strong>, Fabian Kilger, Christopher Roemheld, Simon Schnückel, Sergej Proskurin, Michalis Polychronakis, and Vasileios P. Kemerlis</p>
+    <p class="pub-venue">ACM Asia Conference on Computer and Communications Security (ASIACCS) · Jul 2024</p>
+    <div class="pub-links"><a href="https://dl.acm.org/doi/abs/10.1145/3634737.3644994">Paper</a><a href="https://github.com/marius-momeu/islab">Code</a><details><summary>BibTeX</summary><pre>@inproceedings{momeu2024islab,
+  title = {ISLAB: Immutable Memory Management Metadata for Commodity Operating System Kernels},
+  author = {Momeu, Marius and Kilger, Fabian and Roemheld, Christopher and Schn{\&quot;u}ckel, Simon and Proskurin, Sergej and Polychronakis, Michalis and Kemerlis, Vasileios P.},
+  booktitle = {ACM Asia Conference on Computer and Communications Security (ASIACCS)},
+  pages = {1159--1172},
+  year = {2024},
+  month = jul,
+}
+</pre></details>
+    </div>
+  </div>
+</article>
+</li></ol>
+<h2 class="bibliography">9</h2>
+<ol class="bibliography"><li><article class="pub" id="proskurin2020xmp">
+  <div class="pub-tag">S&amp;P</div>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/9152671">xMP: Selective Memory Protection for Kernel and User Space</a></h3>
+    <p class="pub-authors">Sergej Proskurin, <strong>Marius Momeu</strong>, Seyedhamed Ghavamnia, Vasileios P. Kemerlis, and Michalis Polychronakis</p>
+    <p class="pub-venue">IEEE Symposium on Security and Privacy (S&amp;P) · May 2020</p>
+    <div class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/9152671">Paper</a><a href="https://github.com/virtsec/xmp">Code</a><details><summary>BibTeX</summary><pre>@inproceedings{proskurin2020xmp,
+  title = {xMP: Selective Memory Protection for Kernel and User Space},
+  author = {Proskurin, Sergej and Momeu, Marius and Ghavamnia, Seyedhamed and Kemerlis, Vasileios P. and Polychronakis, Michalis},
+  booktitle = {IEEE Symposium on Security and Privacy (S&amp;P)},
+  pages = {563--577},
+  year = {2020},
+  month = may,
+  organization = {IEEE},
+}
+</pre></details>
+    </div>
+  </div>
+</article>
+</li></ol>
+  </div>
+  <p><a class="more" href="/publications/">All publications →</a></p>
+</section>
+
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Marius Momeu</span>
+      <ul class="links">
+  <li><a href="mailto:marius.momeu@berkeley.edu">Email</a></li>
+  <li><a href="https://scholar.google.com/citations?user=HY5JCGUAAAAJ">Google Scholar</a></li>
+  <li><a href="https://github.com/marius-momeu">GitHub</a></li>
+  <li><a href="https://www.linkedin.com/in/mariusmomeu">LinkedIn</a></li>
+  <li><a href="https://x.com/MariusMomeu">X</a></li>
+</ul>
+
+    </footer>
+  </body>
+</html>

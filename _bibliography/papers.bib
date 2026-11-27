@@ -15,8 +15,9 @@
 }
 
 @inproceedings{proskurin2020xmp,
+  selected    = {true},
+  selected_order = {9},
   bibtex_show  = {true},
-  selected     = {true},
   abbr         = {S&P},
   title        = {xMP: Selective Memory Protection for Kernel and User Space},
   author       = {Proskurin, Sergej and Momeu, Marius and Ghavamnia, Seyedhamed and Kemerlis, Vasileios P. and Polychronakis, Michalis},
@@ -43,8 +44,9 @@
 }
 
 @inproceedings{momeu2024safeslab,
-  bibtex_show = {true},
   selected    = {true},
+  selected_order = {7},
+  bibtex_show = {true},
   abbr        = {CCS},
   title       = {Safeslab: Mitigating Use-After-Free Vulnerabilities via Memory Protection Keys},
   author      = {Momeu, Marius and Schn{\"u}ckel, Simon and Angnis, Kai and Polychronakis, Michalis and Kemerlis, Vasileios P.},
@@ -57,8 +59,9 @@
 }
 
 @inproceedings{momeu2024islab,
-  bibtex_show = {true},
   selected    = {true},
+  selected_order = {8},
+  bibtex_show = {true},
   abbr        = {ASIACCS},
   title       = {ISLAB: Immutable Memory Management Metadata for Commodity Operating System Kernels},
   author      = {Momeu, Marius and Kilger, Fabian and Roemheld, Christopher and Schn{\"u}ckel, Simon and Proskurin, Sergej and Polychronakis, Michalis and Kemerlis, Vasileios P.},
@@ -71,11 +74,12 @@
 }
 
 @inproceedings{momeu2025iubik,
+  selected    = {true},
+  selected_order = {6},
   bibtex_show  = {true},
-  selected     = {true},
   abbr         = {S&P},
   title        = {IUBIK: Isolating User Bytes in Commodity Operating System Kernels via Memory Tagging Extensions},
-  author       = {Momeu, Marius and Gaidis, Alexander J. and vd Heidt, Jasper and Kemerlis, Vasileios P.},
+  author       = {Momeu, Marius and Gaidis, Alexander J. and {vd Heidt}, Jasper and Kemerlis, Vasileios P.},
   booktitle    = {IEEE Symposium on Security and Privacy (S&P)},
   pages        = {867--885},
   year         = {2025},
@@ -86,8 +90,9 @@
 }
 
 @inproceedings{andreas2026hypermirage,
-  bibtex_show = {true},
   selected    = {true},
+  selected_order = {5},
+  bibtex_show = {true},
   abbr        = {NDSS},
   title       = {HyperMirage: Direct State Manipulation in Hybrid Virtual CPU Fuzzing},
   author      = {Andreas, Manuel and Specht, Fabian and Momeu, Marius},
@@ -105,7 +110,63 @@
   title       = {Retrofitting Operating System Security via Commodity Hardware Extensions},
   school      = {Technische Universität München},
   year        = {2026},
+  month       = {March},
   pages       = {151},
   abstract    = {This thesis proposes hardening schemes that mitigate memory-safety errors in operating systems efficiently. We leverage recent hardware primitives for fine-grained memory isolation to design compartmentalization and heap hardening frameworks that thwart dangling pointers, type confusion, and arbitrary R/W, which are key exploitation capabilities. We evaluate our techniques on the Linux kernel. Lastly, we improve fuzzing for finding critical vulnerabilities in hypervisors.},
   pdf         = {https://mediatum.ub.tum.de/doc/1834845/1834845.pdf},
+}
+
+@article{cornelius2026ideas,
+  selected    = {true},
+  selected_order = {4},
+  bibtex_show = {true},
+  abbr        = {S&P Mag.},
+  title       = {IDEAS: C-to-Rust Translation Using Improved Large Language Model Decoding and Automated Equivalence Testing},
+  author      = {Cornelius, Cory and Melara, Marcela S. and Xu, Wei and Arvinte, Marius and Momeu, Marius and He, Jingxuan and Sen, Koushik and Song, Dawn},
+  journal     = {IEEE Security \& Privacy},
+  pages       = {2--11},
+  year        = {2026},
+  html        = {https://ieeexplore.ieee.org/abstract/document/11635938}
+}
+
+@article{hou2026revelio,
+  selected    = {true},
+  selected_order = {3},
+  bibtex_show = {true},
+  abbr        = {arXiv},
+  title       = {Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection For Repository-Scale Codebases},
+  author      = {Hou, Yiwei and Wang, Hao and Lyu, Muxi and Momeu, Marius and Nguyen, Eric and Yang, Taige and Sen, Koushik and Song, Dawn and Wagner, David},
+  journal     = {arXiv preprint arXiv:2606.22263},
+  year        = {2026},
+  month       = {June},
+  arxiv       = {2606.22263},
+  code        = {https://github.com/m1-llie/Revelio}
+}
+
+@article{momeu2026crustify,
+  selected    = {true},
+  selected_order = {1},
+  bibtex_show = {true},
+  abbr        = {arXiv},
+  title       = {Crustify: Repository-Level Generation of Safe Rust Bindings with LLM Agents and Coverage-Guided Testing},
+  author      = {Momeu, Marius and Arvinte, Marius and Cornelius, Cory and Sen, Koushik},
+  journal     = {arXiv preprint arXiv:2611.10394},
+  year        = {2026},
+  month       = {November},
+  arxiv       = {2611.10394},
+  code        = {https://github.com/crustify-rs/crustify}
+}
+
+@article{momeu2026soundness,
+  selected    = {true},
+  selected_order = {2},
+  bibtex_show = {true},
+  abbr        = {arXiv},
+  title       = {Agentic Discovery of Soundness Bugs in Safe Rust Bindings},
+  author      = {Momeu, Marius and Sen, Koushik},
+  journal     = {arXiv preprint arXiv:2611.31813},
+  year        = {2026},
+  month       = {November},
+  arxiv       = {2611.31813},
+  code        = {https://github.com/crustify-rs/crustify}
 }

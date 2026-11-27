@@ -1,0 +1,6 @@
+<ul class="links">
+  <li><a href="mailto:{{ site.email }}">Email</a></li>
+  {%- for link in site.links %}
+  <li><a href="{{ link.url }}">{{ link.name }}</a></li>
+  {%- endfor %}
+</ul>

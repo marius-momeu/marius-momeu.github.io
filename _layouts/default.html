@@ -22,6 +22,7 @@
       <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <nav aria-label="Main">
         <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
+        <a href="{{ '/disclosures/' | relative_url }}"{% if page.url == '/disclosures/' %} aria-current="page"{% endif %}>Disclosures</a>
         <a href="{{ site.cv | relative_url }}">CV</a>
       </nav>
     </header>

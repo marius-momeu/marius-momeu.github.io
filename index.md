@@ -20,24 +20,24 @@ home: true
 
 <div class="prose" markdown="1">
 
-I'm a software security researcher and postdoc in the
-[Sky Computing Lab](https://sky.cs.berkeley.edu/people/) at UC Berkeley, working
-with [Koushik Sen](https://people.eecs.berkeley.edu/~ksen/). I build AI agents that
-write more secure and correct software, and that find and fix memory-safety bugs
-in the code we already depend on.
+I'm a postdoc researcher working on AI for software security in the
+[Sky Computing Lab](https://sky.cs.berkeley.edu/people/) at UC Berkeley, advised by [Koushik Sen](https://people.eecs.berkeley.edu/~ksen/). I build AI agents that
+write more secure and correct software, and that find and fix memory-safety and correctness bugs in critical systems code.
 
 My main project is **[Crustify](https://github.com/crustify-rs/crustify)**, an
-open-source agent harness for Rust. Its agents' output is accepted only once tests,
-sanitizers or Miri confirm it. Crustify:
+open-source agent harness for automating Rust tasks on real-world targets, at
+scale. It uses AI discovery along multiple objectives and adversarial testing to
+migrate projects to safe Rust, with empirical evidence for correctness.
+More specifically, Crustify:
 
 - migrates C/C++ codebases to Rust,
 - generates safe Rust bindings for C libraries ([paper](https://arxiv.org/abs/2611.10394)),
-- audits Rust code for undefined behavior: 225 bugs in 16 crates, plus 11 in the
-  Linux kernel's Rust abstractions ([paper](https://arxiv.org/abs/2611.31813)).
+- audits Rust code for undefined behavior ([paper](https://arxiv.org/abs/2611.31813)).
 
-I also worked on [Revelio](https://github.com/m1-llie/Revelio), which finds and
+Crustify found 225 bugs in 16 crates, plus 11 in the
+  Linux kernel's Rust abstractions (see [Disclosures](/disclosures/)). I also worked on [Revelio](https://github.com/m1-llie/Revelio), which finds and
 reproduces memory-safety bugs in C, and [KISS Sorcar](https://github.com/ksenxx/kiss_ai),
-an agent framework for long-horizon tasks.
+a general-purpose agent for AI discovery and recursive self-improvement.
 
 Before Berkeley, I did my Ph.D. (_summa cum laude_) at
 [TU Munich](https://www.sec.in.tum.de/i20/people) with

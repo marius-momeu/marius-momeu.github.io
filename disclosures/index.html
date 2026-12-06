@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"><title>Disclosures · Marius Momeu</title>
+    <meta name="description" content="Security vulnerabilities and memory-safety bugs disclosed by Marius Momeu and fixed upstream, including CVEs in Wazuh and FFmpeg and undefined behavior in Rust crates such as rust-openssl, rusqlite, mlua and git2-rs.">
+    <link rel="canonical" href="https://marius.momeu.io/disclosures/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Disclosures · Marius Momeu">
+    <meta property="og:description" content="Security vulnerabilities and memory-safety bugs disclosed by Marius Momeu and fixed upstream, including CVEs in Wazuh and FFmpeg and undefined behavior in Rust crates such as rust-openssl, rusqlite, mlua and git2-rs.">
+    <meta property="og:url" content="https://marius.momeu.io/disclosures/">
+    <meta property="og:image" content="https://marius.momeu.io/assets/img/marius-640.webp">
+    <meta name="color-scheme" content="light dark">
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/assets/css/main.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-name" href="/">Marius Momeu</a>
+      <nav aria-label="Main">
+        <a href="/publications/">Publications</a>
+        <a href="/disclosures/" aria-current="page">Disclosures</a>
+        <a href="/assets/pdf/cv-marius.pdf">CV</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="page-title">Disclosures</h1>
+<p class="lede">Vulnerabilities and memory-safety bugs I reported that have since been
+fixed upstream. Another 64 reports are still under disclosure. Most of the Rust findings come from audits with
+<a href="https://github.com/crustify-rs/crustify">Crustify</a>. </p>
+
+<div class="prose">
+
+  <h2 id="cves">CVEs</h2>
+
+  <p><strong><a href="https://github.com/FFmpeg/FFmpeg">FFmpeg</a></strong></p>
+
+  <ul>
+    <li>CVE-2026-52168 (pending): heap overflow in <code class="language-plaintext highlighter-rouge">filter_frame</code> of <code class="language-plaintext highlighter-rouge">vf_kerndeint</code> (<a href="https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/23000">fix</a>)</li>
+    <li>CVE-2026-52169 (pending): heap overflow in <code class="language-plaintext highlighter-rouge">draw_block_rectangle</code> of <code class="language-plaintext highlighter-rouge">vf_codecview</code> (<a href="https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/22996">fix</a>)</li>
+    <li>CVE-2026-52170 (pending): integer overflow in the ADPCM N64 decoder (<a href="https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/22999">fix</a>)</li>
+    <li>CVE-2026-52171 (pending): integer overflow in <code class="language-plaintext highlighter-rouge">ff_pcm_read_seek</code> (<a href="https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/22999">fix</a>)</li>
+    <li>CVE-2026-52172 (pending): integer overflow in <code class="language-plaintext highlighter-rouge">xwma_read_header</code> (<a href="https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/22999">fix</a>)</li>
+    <li>CVE-2026-52173 (pending): missing error return in <code class="language-plaintext highlighter-rouge">decode_init</code> of the RALF decoder (<a href="https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/22997">fix</a>)</li>
+  </ul>
+
+  <p><strong><a href="https://github.com/wazuh/wazuh">Wazuh</a></strong></p>
+
+  <ul>
+    <li><a href="https://github.com/wazuh/wazuh/security/advisories/GHSA-qvqj-p8mm-r7h3">CVE-2026-41499</a>: heap buffer underflows in <code class="language-plaintext highlighter-rouge">parse_uname_string()</code></li>
+    <li><a href="https://github.com/wazuh/wazuh/security/advisories/GHSA-j4c7-hwjw-8857">CVE-2026-26204</a>: heap buffer underflow in <code class="language-plaintext highlighter-rouge">GetAlertData()</code></li>
+  </ul>
+
+  <h2 id="bugs-fixed-upstream">Bugs fixed upstream</h2>
+
+  <p><strong><a href="https://github.com/rust-openssl/rust-openssl">rust-openssl</a></strong></p>
+
+  <ul>
+    <li>Out-of-bounds write in <code class="language-plaintext highlighter-rouge">PkeyCtxRef::verify_recover</code> (<a href="https://github.com/rust-openssl/rust-openssl/issues/2671">#2671</a>, <a href="https://github.com/rust-openssl/rust-openssl/pull/2702">fix</a>)</li>
+    <li>Aliasing violation in <code class="language-plaintext highlighter-rouge">aes::wrap_key</code> and <code class="language-plaintext highlighter-rouge">aes::unwrap_key</code> (<a href="https://github.com/rust-openssl/rust-openssl/issues/2672">#2672</a>, <a href="https://github.com/rust-openssl/rust-openssl/pull/2721">fix</a>)</li>
+    <li>Aliasing violation in <code class="language-plaintext highlighter-rouge">SslStream::read_early_data</code> (<a href="https://github.com/rust-openssl/rust-openssl/issues/2672">#2672</a>, <a href="https://github.com/rust-openssl/rust-openssl/pull/2721">fix</a>)</li>
+    <li>Use-after-free in <code class="language-plaintext highlighter-rouge">X509StoreContextRef::verify_cert</code> and <code class="language-plaintext highlighter-rouge">current_cert</code> (<a href="https://github.com/rust-openssl/rust-openssl/issues/2680">#2680</a>, <a href="https://github.com/rust-openssl/rust-openssl/pull/2703">fix</a>)</li>
+    <li>NULL pointer dereference in <code class="language-plaintext highlighter-rouge">DsaRef::p</code> (<a href="https://github.com/rust-openssl/rust-openssl/issues/2681">#2681</a>, <a href="https://github.com/rust-openssl/rust-openssl/pull/2688">fix</a>)</li>
+    <li>Out-of-bounds write in <code class="language-plaintext highlighter-rouge">cipher_update</code> (<a href="https://github.com/rust-openssl/rust-openssl/issues/2682">#2682</a>, <a href="https://github.com/rust-openssl/rust-openssl/pull/2704">fix</a>)</li>
+  </ul>
+
+  <p><strong><a href="https://github.com/rusqlite/rusqlite">rusqlite</a></strong></p>
+
+  <ul>
+    <li>Use-after-free in <code class="language-plaintext highlighter-rouge">trace_v2</code>, <code class="language-plaintext highlighter-rouge">busy_handler</code> and the hook callbacks (<a href="https://github.com/rusqlite/rusqlite/pull/1899">fix</a>)</li>
+    <li>Data race in <code class="language-plaintext highlighter-rouge">create_aggregate_function</code> and <code class="language-plaintext highlighter-rouge">create_window_function</code> (<a href="https://github.com/rusqlite/rusqlite/pull/1898">fix</a>)</li>
+    <li>Use-after-free in <code class="language-plaintext highlighter-rouge">Connection::column_metadata</code> (<a href="https://github.com/rusqlite/rusqlite/issues/1950">#1950</a>, <a href="https://github.com/rusqlite/rusqlite/pull/1960">fix</a>)</li>
+    <li>Use-after-free in <code class="language-plaintext highlighter-rouge">vtab::InValues</code> (<a href="https://github.com/rusqlite/rusqlite/issues/1951">#1951</a>, <a href="https://github.com/rusqlite/rusqlite/pull/1958">fix</a>)</li>
+    <li>Use-after-free in <code class="language-plaintext highlighter-rouge">ChangesetIter::start_strm</code> (<a href="https://github.com/rusqlite/rusqlite/issues/1954">#1954</a>, <a href="https://github.com/rusqlite/rusqlite/pull/1959">fix</a>)</li>
+    <li>NULL pointer dereference in <code class="language-plaintext highlighter-rouge">Statement::clear_bindings</code> (<a href="https://github.com/rusqlite/rusqlite/issues/1955">#1955</a>, <a href="https://github.com/rusqlite/rusqlite/pull/1956">fix</a>)</li>
+    <li>Type confusion in <code class="language-plaintext highlighter-rouge">Context::set_aux</code> (<a href="https://github.com/rusqlite/rusqlite/issues/1994">#1994</a>, <a href="https://github.com/rusqlite/rusqlite/pull/1997">fix</a>)</li>
+  </ul>
+
+  <p><strong><a href="https://github.com/rust-lang/git2-rs">git2-rs</a></strong></p>
+
+  <ul>
+    <li>Data race in <code class="language-plaintext highlighter-rouge">Diff</code> (<a href="https://github.com/rust-lang/git2-rs/issues/1333">#1333</a>, <a href="https://github.com/rust-lang/git2-rs/pull/1342">fix</a>)</li>
+    <li>NULL function-pointer call in <code class="language-plaintext highlighter-rouge">OdbWriter::finalize</code> (<a href="https://github.com/rust-lang/git2-rs/issues/1337">#1337</a>, <a href="https://github.com/rust-lang/git2-rs/pull/1345">fix</a>)</li>
+    <li>Use-after-free in <code class="language-plaintext highlighter-rouge">Repository::set_namespace</code> (<a href="https://github.com/rust-lang/git2-rs/issues/1330">#1330</a>, <a href="https://github.com/rust-lang/git2-rs/pull/1343">fix</a>)</li>
+    <li>Use-after-free in <code class="language-plaintext highlighter-rouge">Repository::set_workdir</code> (<a href="https://github.com/rust-lang/git2-rs/issues/1330">#1330</a>, <a href="https://github.com/rust-lang/git2-rs/pull/1344">fix</a>)</li>
+    <li>Lost error in transport factory <code class="language-plaintext highlighter-rouge">connect</code> (<a href="https://github.com/rust-lang/git2-rs/issues/1341">#1341</a>, <a href="https://github.com/rust-lang/git2-rs/pull/1349">fix</a>)</li>
+  </ul>
+
+  <p><strong><a href="https://github.com/aws/aws-lc-rs">aws-lc-rs</a></strong></p>
+
+  <ul>
+    <li>Missing key validation in <code class="language-plaintext highlighter-rouge">PublicKeyComponents</code> (<a href="https://github.com/aws/aws-lc-rs/issues/1299">#1299</a>, <a href="https://github.com/aws/aws-lc-rs/pull/1302">fix</a>)</li>
+    <li>Weak-key check bypass in single DES (<a href="https://github.com/aws/aws-lc-rs/issues/1300">#1300</a>, <a href="https://github.com/aws/aws-lc-rs/pull/1303">fix</a>)</li>
+    <li>Uninitialized read in <code class="language-plaintext highlighter-rouge">SymmetricCipherKey::aes</code> (<a href="https://github.com/aws/aws-lc-rs/issues/1326">#1326</a>, <a href="https://github.com/aws/aws-lc-rs/pull/1337">fix</a>)</li>
+  </ul>
+
+  <p><strong><a href="https://github.com/denoland/rusty_v8">rusty_v8</a></strong></p>
+
+  <ul>
+    <li>Out-of-bounds write in <code class="language-plaintext highlighter-rouge">String::write_v2</code> (<a href="https://github.com/denoland/rusty_v8/issues/2102">#2102</a>, <a href="https://github.com/denoland/rusty_v8/pull/2115">fix</a>)</li>
+  </ul>
+
+  <p><strong><a href="https://github.com/gyscos/zstd-rs">zstd-rs</a></strong></p>
+
+  <ul>
+    <li>Use-after-free in the block API (<a href="https://github.com/gyscos/zstd-rs/issues/415">#415</a>, <a href="https://github.com/gyscos/zstd-rs/pull/417">fix</a>)</li>
+    <li>Out-of-bounds write in <code class="language-plaintext highlighter-rouge">NoOp::run</code> (<a href="https://github.com/gyscos/zstd-rs/issues/416">#416</a>, <a href="https://github.com/gyscos/zstd-rs/pull/417">fix</a>)</li>
+  </ul>
+
+  <p><strong><a href="https://github.com/mlua-rs/mlua">mlua</a></strong></p>
+
+  <ul>
+    <li>Use-after-free in <code class="language-plaintext highlighter-rouge">collect_userdata</code> (<a href="https://github.com/mlua-rs/mlua/issues/755">#755</a>, <a href="https://github.com/mlua-rs/mlua/commit/8400f85902">fix</a>)</li>
+    <li>Use-after-free in <code class="language-plaintext highlighter-rouge">AnyUserData::destroy</code> (<a href="https://github.com/mlua-rs/mlua/issues/756">#756</a>, <a href="https://github.com/mlua-rs/mlua/commit/276db4d890">fix</a>)</li>
+    <li>Out-of-bounds access in <code class="language-plaintext highlighter-rouge">Thread::resume</code> (<a href="https://github.com/mlua-rs/mlua/issues/758">#758</a>, <a href="https://github.com/mlua-rs/mlua/commit/1bda8eb38e">fix</a>)</li>
+    <li>Use-after-free of a closed <code class="language-plaintext highlighter-rouge">Lua</code> during <code class="language-plaintext highlighter-rouge">lua_close</code> (<a href="https://github.com/mlua-rs/mlua/issues/759">#759</a>, <a href="https://github.com/mlua-rs/mlua/commit/e146588e32">fix</a>)</li>
+    <li>Aliasing violation in <code class="language-plaintext highlighter-rouge">UserDataRef</code> (<a href="https://github.com/mlua-rs/mlua/issues/760">#760</a>, <a href="https://github.com/mlua-rs/mlua/commit/682fb4cd60">fix</a>)</li>
+    <li>Unsound main-thread resume in <code class="language-plaintext highlighter-rouge">Thread::resume</code> (<a href="https://github.com/mlua-rs/mlua/issues/761">#761</a>, <a href="https://github.com/mlua-rs/mlua/commit/fbbd1ea3d4">fix</a>)</li>
+    <li>Panic unwinding across FFI in <code class="language-plaintext highlighter-rouge">Lua::exec_raw</code> (<a href="https://github.com/mlua-rs/mlua/issues/762">#762</a>, <a href="https://github.com/mlua-rs/mlua/commit/064d210cd5">fix</a>)</li>
+    <li>Use-after-free in <code class="language-plaintext highlighter-rouge">UserDataRef::drop</code> (<a href="https://github.com/mlua-rs/mlua/issues/763">#763</a>, <a href="https://github.com/mlua-rs/mlua/commit/682fb4cd60">fix</a>)</li>
+    <li>Type confusion in <code class="language-plaintext highlighter-rouge">create_userdata</code> (<a href="https://github.com/mlua-rs/mlua/issues/764">#764</a>, <a href="https://github.com/mlua-rs/mlua/commit/c15d1f73cc">fix</a>)</li>
+    <li>Aliasing violation in <code class="language-plaintext highlighter-rouge">Scope</code> teardown (<a href="https://github.com/mlua-rs/mlua/issues/765">#765</a>, <a href="https://github.com/mlua-rs/mlua/commit/e4699f2f9e">fix</a>)</li>
+  </ul>
+
+</div>
+
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Marius Momeu</span>
+      <ul class="links">
+  <li><a href="mailto:marius.momeu@berkeley.edu">Email</a></li>
+  <li><a href="https://scholar.google.com/citations?user=HY5JCGUAAAAJ">Google Scholar</a></li>
+  <li><a href="https://github.com/marius-momeu">GitHub</a></li>
+  <li><a href="https://www.linkedin.com/in/mariusmomeu">LinkedIn</a></li>
+  <li><a href="https://x.com/MariusMomeu">X</a></li>
+</ul>
+
+    </footer>
+  </body>
+</html>

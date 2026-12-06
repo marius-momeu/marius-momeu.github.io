@@ -19,6 +19,7 @@
       <a class="site-name" href="/">Marius Momeu</a>
       <nav aria-label="Main">
         <a href="/publications/">Publications</a>
+        <a href="/disclosures/">Disclosures</a>
         <a href="/assets/pdf/cv-marius.pdf">CV</a>
       </nav>
     </header>
@@ -41,26 +42,26 @@
 
 <div class="prose">
 
-  <p>I’m a software security researcher and postdoc in the
-<a href="https://sky.cs.berkeley.edu/people/">Sky Computing Lab</a> at UC Berkeley, working
-with <a href="https://people.eecs.berkeley.edu/~ksen/">Koushik Sen</a>. I build AI agents that
-write more secure and correct software, and that find and fix memory-safety bugs
-in the code we already depend on.</p>
+  <p>I’m a postdoc researcher working on AI for software security in the
+<a href="https://sky.cs.berkeley.edu/people/">Sky Computing Lab</a> at UC Berkeley, advised by <a href="https://people.eecs.berkeley.edu/~ksen/">Koushik Sen</a>. I build AI agents that
+write more secure and correct software, and that find and fix memory-safety and correctness bugs in critical systems code.</p>
 
   <p>My main project is <strong><a href="https://github.com/crustify-rs/crustify">Crustify</a></strong>, an
-open-source agent harness for Rust. Its agents’ output is accepted only once tests,
-sanitizers or Miri confirm it. Crustify:</p>
+open-source agent harness for automating Rust tasks on real-world targets, at
+scale. It uses AI discovery along multiple objectives and adversarial testing to
+migrate projects to safe Rust, with empirical evidence for correctness.
+More specifically, Crustify:</p>
 
   <ul>
     <li>migrates C/C++ codebases to Rust,</li>
     <li>generates safe Rust bindings for C libraries (<a href="https://arxiv.org/abs/2611.10394">paper</a>),</li>
-    <li>audits Rust code for undefined behavior: 225 bugs in 16 crates, plus 11 in the
-Linux kernel’s Rust abstractions (<a href="https://arxiv.org/abs/2611.31813">paper</a>).</li>
+    <li>audits Rust code for undefined behavior (<a href="https://arxiv.org/abs/2611.31813">paper</a>).</li>
   </ul>
 
-  <p>I also worked on <a href="https://github.com/m1-llie/Revelio">Revelio</a>, which finds and
+  <p>Crustify found 225 bugs in 16 crates, plus 11 in the
+  Linux kernel’s Rust abstractions (see <a href="/disclosures/">Disclosures</a>). I also worked on <a href="https://github.com/m1-llie/Revelio">Revelio</a>, which finds and
 reproduces memory-safety bugs in C, and <a href="https://github.com/ksenxx/kiss_ai">KISS Sorcar</a>,
-an agent framework for long-horizon tasks.</p>
+a general-purpose agent for AI discovery and recursive self-improvement.</p>
 
   <p>Before Berkeley, I did my Ph.D. (<em>summa cum laude</em>) at
 <a href="https://www.sec.in.tum.de/i20/people">TU Munich</a> with

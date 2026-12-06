@@ -34,7 +34,7 @@ More specifically, Crustify:
 - generates safe Rust bindings for C libraries ([paper](https://arxiv.org/abs/2611.10394)),
 - audits Rust code for undefined behavior ([paper](https://arxiv.org/abs/2611.31813)).
 
-Crustify has found 224 distinct undefined-behavior bugs: 213 in 16 widely used Rust
+Crustify found 213 distinct undefined-behavior bugs in 16 widely used Rust
 bindings to C and C++ libraries and three crates that use them, and 11 in the Linux
 kernel's Rust abstractions. We have reported 88 of them so far, and 30 are already
 fixed (see [Disclosures](/disclosures/)).

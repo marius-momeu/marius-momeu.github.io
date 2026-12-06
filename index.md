@@ -22,20 +22,24 @@ home: true
 
 I'm a postdoc researcher working on AI for software security in the
 [Sky Computing Lab](https://sky.cs.berkeley.edu/people/) at UC Berkeley, advised by [Koushik Sen](https://people.eecs.berkeley.edu/~ksen/). I build AI agents that
-write more secure and correct software, and that find and fix memory-safety and correctness bugs in critical systems code.
+write more secure and correct software, and that find and fix memory-safety and correctness bugs in critical systems.
 
 My main project is **[Crustify](https://github.com/crustify-rs/crustify)**, an
 open-source agent harness for automating Rust tasks on real-world targets, at
-scale. It uses AI discovery along multiple objectives and adversarial testing to
+scale. It uses AI discovery along multiple objectives and adversarial review to
 migrate projects to safe Rust, with empirical evidence for correctness.
 More specifically, Crustify:
 
-- migrates C/C++ codebases to Rust,
+- migrates C codebases to Rust,
 - generates safe Rust bindings for C libraries ([paper](https://arxiv.org/abs/2611.10394)),
 - audits Rust code for undefined behavior ([paper](https://arxiv.org/abs/2611.31813)).
 
-Crustify found 225 bugs in 16 crates, plus 11 in the
-  Linux kernel's Rust abstractions (see [Disclosures](/disclosures/)). I also worked on [Revelio](https://github.com/m1-llie/Revelio), which finds and
+Crustify has found 224 distinct undefined-behavior bugs: 213 in 16 widely used Rust
+bindings to C and C++ libraries and three crates that use them, and 11 in the Linux
+kernel's Rust abstractions. We have reported 88 of them so far, and 30 are already
+fixed (see [Disclosures](/disclosures/)).
+
+I also worked on [Revelio](https://github.com/m1-llie/Revelio), which finds and
 reproduces memory-safety bugs in C, and [KISS Sorcar](https://github.com/ksenxx/kiss_ai),
 a general-purpose agent for AI discovery and recursive self-improvement.
 
